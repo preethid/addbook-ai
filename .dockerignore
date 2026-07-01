@@ -1,0 +1,6 @@
+target
+terraform
+.git
+.claude
+*.md
+addressbook_screenshot.png
